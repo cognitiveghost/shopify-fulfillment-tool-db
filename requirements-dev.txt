@@ -21,4 +21,4 @@ ruff>=0.17.6,<0.18      # Fast Python linter and formatter (replaces black + fla
 # ----------------------
 pyinstaller>=6.22.3     # Package application into standalone executables
 pyinstaller-hooks-contrib>=2026.10  # Additional hooks for PyInstaller
-markdown>=3.11.3  # user guide build (shared/guide/build.py)
+markdown>=3.11.4  # user guide build (shared/guide/build.py)
